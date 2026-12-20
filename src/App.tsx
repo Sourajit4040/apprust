@@ -140,7 +140,7 @@ export default function App() {
     if (!selectedId) return;
     const remaining = objects.filter((object) => object.id !== selectedId);
     setObjects(remaining);
-    setSelectedId(remaining.at(-1)?.id ?? null);
+    setSelectedId(remaining[remaining.length - 1]?.id ?? null);
   }
 
   function updateVector(property: "position" | "rotation" | "scale", axis: number, value: number) {
