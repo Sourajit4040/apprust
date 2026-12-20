@@ -2,7 +2,7 @@
 
 Apprust is an AI-focused 3D modeling prototype, separate from the anatomy atlas in the parent repository. It uses Tauri 2 with a Rust command layer and a React/Three.js viewport.
 
-**Platform status:** Windows-first development build. macOS is planned next and is not included or tested yet. No Windows `.exe` installer is included in this source checkout; the Windows build workflow can produce one after this project is pushed to a GitHub repository.
+**Platform status:** Windows-first development build. macOS is planned next and is not included or tested yet. No Windows installer is included in this source checkout; the GitHub Actions workflow builds Windows installers on pushes to `main` and uploads them as an `Apprust-Windows` artifact.
 
 ## What works in this prototype
 

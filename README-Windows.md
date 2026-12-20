@@ -4,7 +4,7 @@ Apprust is currently a Windows-first prototype. macOS packaging is planned separ
 
 ## Current package status
 
-This checkout contains source code only. It does not contain a compiled `.exe` or `.msi`. The local environment used to prepare it is missing the Microsoft C++ linker (`link.exe`), so a Windows installer could not be built here.
+This checkout contains source code only; it does not contain a compiled `.exe` or `.msi`. The Windows installer workflow runs on GitHub Actions and uploads an `Apprust-Windows` artifact when it succeeds. macOS packaging is planned separately; no macOS build is included here.
 
 ## Build locally
 
@@ -19,4 +19,4 @@ Look under `src-tauri/target/release/bundle/nsis/` for the setup `.exe` and `src
 
 ## Build on GitHub
 
-After this project is pushed as the root of a GitHub repository, run **Actions → Windows installer → Run workflow**. The workflow uploads an `Apprust-Windows.zip` artifact containing the Windows installer(s) and this README. No GitHub repository or release artifact has been created from this checkout.
+In [the Apprust repository](https://github.com/Sourajit4040/apprust), open **Actions → Windows installer → Run workflow** to start a build manually. The workflow also runs on pushes to `main`. Once a run succeeds, download the `Apprust-Windows` artifact; it contains `Apprust-Windows.zip` with the Windows installer(s) and these READMEs. The ZIP is a workflow artifact, not a GitHub Release.
